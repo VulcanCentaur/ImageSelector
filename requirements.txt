@@ -1,0 +1,17 @@
+# Requirements for Landscape Aesthetic Ranker
+# NIMA + CLIP Implementation
+
+torch>=2.0.0
+torchvision>=0.15.0
+pillow>=9.0.0
+numpy>=1.21.0
+opencv-python>=4.6.0
+ftfy>=6.1.0
+regex>=2022.1.18
+tqdm>=4.64.0
+
+# CLIP model
+git+https://github.com/openai/CLIP.git
+
+# Optional: For NIMA pretrained weights
+# Download from: https://github.com/idealo/image-quality-assessment

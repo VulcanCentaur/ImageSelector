@@ -1,0 +1,4 @@
+# API server (ML deps: use project venv - torch, clip, torchvision, pillow, opencv-python, numpy)
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+python-multipart>=0.0.6
